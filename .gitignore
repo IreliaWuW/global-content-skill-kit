@@ -1,0 +1,11 @@
+private-sources/
+*.pdf
+*.docx
+*.epub
+*.mobi
+*.azw3
+*.txt
+
+.DS_Store
+Thumbs.db
+.env

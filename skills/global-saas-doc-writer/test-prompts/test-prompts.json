@@ -1,0 +1,18 @@
+[
+  {
+    "name": "help-center-ai-feature",
+    "prompt": "Use the global-saas-doc-writer skill to write a Help Center article for a fictional product called NimbusBoard. The feature is Smart Summaries. Admins can turn it on at `Settings > AI features > Smart Summaries`. It creates draft summaries from recent project update threads. Users should review drafts before sharing."
+  },
+  {
+    "name": "troubleshooting-cloud-sync",
+    "prompt": "Use the global-saas-doc-writer skill to write a troubleshooting guide for a fictional cloud product called AtlasSync. Symptom: a sync job is stuck in Pending. Known causes: missing project permission, exceeded job quota, or paused connector. Include quick checks, fixes, and escalation details."
+  },
+  {
+    "name": "release-note-developer-tool",
+    "prompt": "Use the global-saas-doc-writer skill to write release notes for a fictional developer tool called ForgeCLI. Changes: added JSON output for `forge deploy status`, fixed a token refresh error, deprecated `--legacy-auth` with removal planned for 2026-09-30."
+  },
+  {
+    "name": "review-ui-doc",
+    "prompt": "Use the global-saas-doc-writer skill to review this fictional UI documentation for global readability and task clarity: 'Simply hit the magic button on the right to spin up your workspace. If things go sideways, check with the boss account.' Return findings and a revised version."
+  }
+]
