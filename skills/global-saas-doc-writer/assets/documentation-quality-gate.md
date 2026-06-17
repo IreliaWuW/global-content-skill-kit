@@ -2,6 +2,15 @@
 
 Use this checklist before publishing or returning documentation.
 
+## Source Safety
+
+- No content was copied, quoted, summarized, or closely paraphrased from `private-sources/`.
+- No private file names, document titles, authors, customers, screenshots, tables, or metadata appear.
+- Examples are fictional or approved public examples.
+- Public tracking files use broad source categories, not private source identifiers.
+- Any citation points to an approved public source.
+- Temporary private notes were not moved into the public repository.
+
 ## Accuracy
 
 - The document does not invent product behavior.
