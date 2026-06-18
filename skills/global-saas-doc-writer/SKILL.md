@@ -43,7 +43,7 @@ If key facts are missing, proceed with clearly marked placeholders only when saf
 7. Include expected results after important actions.
 8. Add restrictions, warnings, troubleshooting, or escalation guidance when failure or risk is likely.
 9. For repository updates, inspect nearby public docs, avoid duplicated guidance, update directly affected related docs, and keep the diff focused.
-10. Apply terminology, UI label, global-readability, command/reference, maintainability, and source-safety rules.
+10. Apply terminology, UI label, global-readability, editorial-consistency, command/reference, maintainability, and source-safety rules.
 11. Review against the quality gate before returning or saving the result.
 
 For deeper guidance, load only the relevant public files:
@@ -84,6 +84,7 @@ Before finalizing, check that:
 - Related docs, changelogs, release notes, or troubleshooting pages are updated when the product change affects them.
 - Repeated setup, warning, or reference content links to a canonical source instead of being duplicated.
 - Steps are ordered, action-led, and testable.
+- Headings, lists, tables, numbers, units, abbreviations, punctuation, and cross-references are consistent.
 - Optional and conditional steps, restrictions, and risk notices appear before the relevant action.
 - The content uses plain global English, consistent terms, and sentence-style headings.
 - Troubleshooting separates symptom, likely cause, fix, and escalation details.
@@ -103,6 +104,8 @@ Before finalizing, check that:
 - In developer docs, identify code-like names by type when needed, such as command, option, parameter, method, class, field, or environment variable.
 - For command examples, explain variables, parameters, and options immediately after the syntax.
 - Use descriptive link text. Do not use "click here."
+- Keep punctuation away from copyable values when users might mistake it for part of the command, placeholder, UI label, API field, or literal value.
+- Use one style for percentages, units, ranges, dates, and abbreviations within a document unless product truth requires an exception.
 
 ## Boundaries
 

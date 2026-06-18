@@ -313,3 +313,161 @@ After:
 > Edit the Markdown source for the setup step, then rebuild or preview the published output.
 
 Why it works: The revision keeps the maintained source in version control and avoids hidden edits in generated files.
+
+## Example 25: Keep Heading Capitalization Consistent
+
+Before:
+
+```markdown
+## Import Support Tickets
+## Review recurring issue trends
+## Fix CSV Errors
+```
+
+After:
+
+```markdown
+## Import support tickets
+## Review recurring issue trends
+## Fix CSV errors
+```
+
+Why it works: The revision uses sentence-style headings consistently and preserves no special product or API capitalization.
+
+## Example 26: Keep Punctuation Out of Copyable Values
+
+Before:
+
+> Enter `OPENVOC-IMPORT,` in `Import prefix`.
+
+After:
+
+> In `Import prefix`, enter `OPENVOC-IMPORT`.
+
+Why it works: The revision removes punctuation that a user might copy into the field by mistake.
+
+## Example 27: Put Units in Table Headings
+
+Before:
+
+| Theme | Current period | Previous period |
+| --- | --- | --- |
+| Billing confusion | 42 tickets | 30 tickets |
+
+After:
+
+| Theme | Current period (tickets) | Previous period (tickets) |
+| --- | --- | --- |
+| Billing confusion | 42 | 30 |
+
+Why it works: The revision makes the unit clear once and keeps table values easy to scan.
+
+## Example 28: Replace Weak Cross-References
+
+Before:
+
+> See the section below for duplicate-ticket cleanup.
+
+After:
+
+> For duplicate-ticket cleanup, see `Review duplicate tickets`.
+
+Why it works: The revision uses a durable target title instead of depending on page position.
+
+## Example 29: Use Plain English Instead of Latin Abbreviations
+
+Before:
+
+> Review recurring issues, e.g., billing confusion and login failures.
+
+After:
+
+> Review recurring issues, such as billing confusion and login failures.
+
+Why it works: The revision is easier for global readers and machine translation.
+
+## Example 30: Label Fictional Example Values
+
+Before:
+
+> Use ticket ID `TCK-984211` to test representative-ticket links.
+
+After:
+
+> Example ticket ID: `TCK-000001`.
+
+Why it works: The revision labels the value as an example and avoids making it look like a real production ticket.
+
+## Example 31: Polish a Help Center Draft Without Over-Editing
+
+Before:
+
+```markdown
+# Using OpenVoC Radar's Trend Dashboard
+
+OpenVoC Radar lets PMs and support leads check VOC trends after importing tickets.
+
+## BEFORE YOU BEGIN
+
+- CSV imported
+- Dedupes reviewed
+- You should look at AI classification
+- Ask an admin for access, etc.
+
+## Find Trends
+
+Go to the new dashboard and review:
+
+- Current period issue count.
+- previous period issue count
+- % change
+- Severity
+- representative tickets, e.g., TCK-49218
+
+NOTE: AI can make mistakes.
+
+WARNING - don't make roadmap decisions from the chart alone.
+```
+
+After:
+
+```markdown
+# Review recurring issue trends
+
+Use OpenVoC Radar to compare recurring support issues after you import tickets and review theme classifications.
+
+## Before you start
+
+- Import the support ticket CSV file.
+- Review duplicate tickets.
+- Review AI-generated theme classifications.
+- Confirm that your role can open `[trend dashboard label]`.
+
+## Review the trend comparison
+
+Go to `[navigation path to trend dashboard]`, then review these columns:
+
+| Column | What to check |
+| --- | --- |
+| Current period (tickets) | The number of matching tickets in the selected period. |
+| Previous period (tickets) | The number of matching tickets in the comparison period. |
+| Percentage change | Whether the recurring issue increased or decreased. |
+| Severity level | The product-approved severity assigned to the issue. |
+| Representative ticket ID | An example source ticket to inspect before follow-up. |
+
+Important: Review AI-generated theme classifications before you share trend findings.
+
+Restriction: Do not use trend data alone to make roadmap, customer, or revenue decisions. Open the representative ticket IDs and confirm the context first.
+```
+
+Why it works: The revision keeps the tone practical while applying editorial consistency rules:
+
+- Uses sentence-style headings consistently.
+- Defines `product manager` by avoiding the one-time acronym `PM`.
+- Replaces the vague acronym `VOC` with the product context already present in the title.
+- Makes list items parallel and action-led.
+- Uses placeholders for unknown UI labels and navigation paths.
+- Puts units in table headings and keeps table entries parallel.
+- Replaces `e.g.` with plain English.
+- Labels the note and restriction by the action they affect.
+- Avoids a real-looking ticket ID by describing the field instead of inventing a value.

@@ -88,6 +88,18 @@ Use this checklist before publishing or returning documentation.
 - Long notes are converted into normal sections.
 - Inline links are necessary at that point in the task, and link text describes the destination.
 
+## Editorial Consistency
+
+- Heading capitalization is consistent across the document and follows sentence style unless an approved surface requires another style.
+- Similar list items use the same grammatical pattern and punctuation style.
+- Colons, commas, semicolons, hyphens, dashes, and sentence punctuation are used consistently.
+- Punctuation is not attached to copied values, commands, placeholders, UI labels, API fields, or code literals in a way that users could copy by mistake.
+- Percentages, units, ranges, dates, and abbreviations use one style unless the UI, API, or code requires an exact form.
+- Tables have clear column headings, units where needed, and a lead-in or caption when the table needs context.
+- Empty table cells, missing values, and placeholder values are explained or marked for review.
+- Cross-references use descriptive link text or target titles instead of only "above", "below", "earlier", "later", or "this section".
+- Examples are labeled, fictional or approved, and do not look like real credentials, customer data, ticket IDs, or production values.
+
 ## Terminology
 
 - Product names, feature names, and UI labels are consistent.

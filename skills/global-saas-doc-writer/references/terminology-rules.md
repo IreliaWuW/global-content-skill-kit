@@ -115,6 +115,9 @@ Avoid "click", "right-click", "tap", "swipe", and similar input-specific verbs u
 - Make acronym plurals with a lowercase `s` when needed.
 - Avoid possessive acronym forms unless the acronym names a person, company, or organization.
 - In machine-translated content, be careful with acronyms that are also common English words.
+- Use one form for each abbreviation within a document. Do not switch between versions with periods and versions without periods.
+- Replace Latin abbreviations with plain English in global user docs when clarity improves, such as "for example" instead of "e.g." and "that is" instead of "i.e."
+- Do not abbreviate product features, roles, or workflow names only to save space. Use an abbreviation only when the audience already searches for it or the product UI uses it.
 
 ## Capitalization and Punctuation
 
@@ -130,6 +133,11 @@ Avoid "click", "right-click", "tap", "swipe", and similar input-specific verbs u
 - Use symbols in running text only when the symbol itself matters, such as a wildcard, operator, key, or literal value.
 - For global money amounts, prefer ISO currency codes when a local symbol could be ambiguous.
 - Do not add thousands separators to values that users must enter literally if the separator would cause an error.
+- Keep punctuation outside placeholders unless the punctuation is part of the value.
+- Avoid punctuation after standalone headings, short labels, table headings, and UI labels.
+- Use colons to introduce examples, tables, and lists when the lead-in points forward to the content.
+- Avoid semicolon-heavy sentences. In product docs, split the sentence or use a list when the relationship is complex.
+- Use hyphens, dashes, and minus signs consistently. Do not use a hyphen as a substitute for a minus sign or a range if precision matters.
 
 ## Contractions
 
@@ -146,6 +154,11 @@ Avoid "click", "right-click", "tap", "swipe", and similar input-specific verbs u
 - Put a leading zero before a decimal value less than 1.
 - Use numerals for exact values, percentages, ratios, versions, slots, labels, and data entry values.
 - Rewrite a sentence that starts with a numeral unless spelling out the number is clearer.
+- Use one percentage style in a document: match the product UI in UI docs, prefer `%` in tables and metric labels, and use words in prose only when that is the local convention.
+- Put the unit in the column heading when every table value uses the same unit.
+- Define whether a range is inclusive or exclusive when the distinction changes product behavior.
+- Keep units and symbols attached to the number they modify. Do not make users infer whether a unit applies to every value in a list or table.
+- Preserve exact version numbers, model names, API versions, and metric labels even when they break the general number style.
 
 ## Consistency Check
 
@@ -160,3 +173,7 @@ Before finalizing, scan for:
 - Words used with multiple meanings in the same document
 - Command, parameter, or option names that are not identified by type
 - Generic UI references that should name a specific field, pane, table, view, or control
+- Mixed styles for percentages, units, ranges, dates, and abbreviations
+- Punctuation that could be copied into a command, value, placeholder, UI label, or API field by mistake
+- Table headings that omit units or use a different grammatical pattern from related headings
+- Cross-references that say only "above", "below", "earlier", "later", or "this section"

@@ -73,6 +73,18 @@ Use conversational language only when it stays grammatically clear. For content 
 
 Keep contractions if they improve naturalness and do not create ambiguity. Remove them in legal, compliance, security, or high-risk instructions if clarity improves.
 
+### Sentence-Style vs. Headline-Style Headings
+
+Use sentence-style headings by default because they are easier to apply consistently across Help Center articles, release notes, FAQs, and troubleshooting guides.
+
+Use headline-style headings only when an existing documentation set, brand system, or publishing surface already requires them. Do not mix heading styles in one article or in a repeated set of release notes.
+
+Decision rule:
+
+- Product documentation default: sentence-style headings.
+- Existing branded surface: follow the surface if it is already consistent.
+- API, command, model, UI label, or product name in a heading: preserve required capitalization.
+
 ### SEO Terms vs. Reader Clarity
 
 Use search terms in headings when they match what readers look for, but define or explain unfamiliar acronyms in the body. Do not introduce a one-time acronym only to make the text look technical.
@@ -98,6 +110,26 @@ Place risk guidance before the risky step. Do not bury restrictions after the us
 Link to related material when it is long, reusable, or maintained elsewhere. Repeat a short prerequisite, restriction, or parameter detail only when leaving the page would interrupt the task.
 
 If content is repeated in multiple places, keep a maintenance plan or prefer linking.
+
+### Editorial Correctness vs. Copyable Accuracy
+
+In commands, code, API fields, UI labels, placeholders, file paths, and data-entry values, copyable accuracy wins over general punctuation style.
+
+Decision rule:
+
+- Do not add punctuation that users might copy into a command or value unless it is part of the literal value.
+- If a sentence needs punctuation after a code literal, rewrite the sentence when the punctuation could be mistaken for part of the value.
+- Keep exact capitalization and symbols for UI labels, API fields, model names, versions, and metrics.
+
+### Percent Symbol vs. Percent Word
+
+Use the form that best preserves product truth and scanability.
+
+Decision rule:
+
+- Match the product UI, API, or metric label when documenting a visible value.
+- Use `%` in tables, dashboards, metric labels, and release notes when compact comparison matters.
+- Use a word form in prose only when the documentation set has chosen that convention and it does not conflict with the product UI.
 
 ### Topic Purity vs. Help Center Convenience
 

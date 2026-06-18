@@ -118,6 +118,21 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Use inline links only when the reader must leave the current topic at that point. Otherwise, use related links or next steps.
 - Use descriptive link text. Do not use "click here."
 
+## Editorial Consistency
+
+- Use one heading-capitalization style within a documentation set. For this skill, sentence-style headings are the default unless product, API, or brand rules require another style.
+- Keep punctuation patterns consistent across similar content types, such as steps, list items, table cells, captions, and release note entries.
+- Use a colon before a list only when the lead-in introduces the list cleanly. Do not force a colon after a heading or fragment.
+- Do not add commas, semicolons, or periods to copied values, commands, code literals, API fields, or UI labels if users might include the punctuation by mistake.
+- Keep list items grammatically parallel. Do not mix commands, noun phrases, and full sentences in one list unless the list is intentionally grouped.
+- Use terminal punctuation consistently in vertical lists: either punctuate every full-sentence item or omit punctuation from short fragments.
+- Put units in table headings when all values in the column use the same unit, such as `Duration (ms)` or `Storage (GB)`.
+- Use one form for percentages, units, ranges, and abbreviations within the same document unless the UI, API, or code requires a different form.
+- Make cross-references durable. Link to the target title or task instead of relying on "above", "below", "later", or visual position.
+- Add a short caption, title, or lead-in when a table, screenshot, or example needs context to stand on its own.
+- Label examples clearly and use placeholders when copied values would otherwise look real, private, or reusable in production.
+- Keep an editorial decision log or terminology file for repeated choices, such as capitalization, abbreviations, product terms, units, punctuation, and link text.
+
 ## Docs-as-Code and Maintainability
 
 - Treat documentation changes as product changes: review the affected Help Center pages, guides, reference pages, changelogs, and release notes when behavior changes.
@@ -152,3 +167,4 @@ These ideas appeared tied to the source owner's brand, products, or internal sty
 - Company-specific A-Z word-list entries that do not generalize to SaaS, AI, cloud, or developer documentation
 - Company-specific DITA tag rules, book-front-matter rules, index-entry rules, and hardware safety notice formatting
 - Company-specific publishing toolchains, repository hosting preferences, contribution processes, or documentation staffing formulas
+- Academic citation systems, manuscript preparation rules, indexing methods, and book-production details that do not help SaaS, cloud, AI, or developer documentation
