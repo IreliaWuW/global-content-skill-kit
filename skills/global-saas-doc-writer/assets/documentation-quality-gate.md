@@ -11,6 +11,17 @@ Use this checklist before publishing or returning documentation.
 - Any citation points to an approved public source.
 - Temporary private notes were not moved into the public repository.
 
+## Docs-as-Code Maintainability
+
+- The change updates every affected public doc type, such as Help Center article, user guide, troubleshooting guide, reference page, changelog, or release note.
+- The factual source of truth is known or the missing fact is marked as a placeholder.
+- The diff is focused enough for a reviewer to verify product accuracy and writing quality.
+- Repeated setup, warning, reference, or policy content links to a canonical page instead of duplicating guidance.
+- Stale UI labels, commands, API fields, screenshots, versions, regions, limits, or release dates were removed or marked for review.
+- Release-related content states affected users, behavior change, required action, and publication timing when known.
+- Required product, engineering, support, legal, security, or localization review is identified for high-risk content.
+- Available repository checks, such as formatting, link validation, build preview, or JSON validation, were run or listed as not run.
+
 ## Accuracy
 
 - The document does not invent product behavior.

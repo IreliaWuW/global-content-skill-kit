@@ -241,3 +241,75 @@ After:
 > - Invalid dates
 
 Why it works: The revision makes each list item use the same grammatical pattern.
+
+## Example 19: Keep Docs Close to Product Changes
+
+Before:
+
+> The new import validator shipped. No doc update needed.
+
+After:
+
+> Update the CSV import article, troubleshooting guide, and release note to include the new required `Ticket ID` validation rule.
+
+Why it works: The revision treats the product behavior change as a documentation change and names the affected surfaces.
+
+## Example 20: Avoid Duplicating Setup Instructions
+
+Before:
+
+> Every export article repeats the full workspace setup procedure.
+
+After:
+
+> Each export article links to `Set up a workspace` and includes only the export-specific requirements.
+
+Why it works: The revision reduces stale duplicated instructions and keeps one canonical setup path.
+
+## Example 21: Mark Unknown Product Facts
+
+Before:
+
+> Team reports refresh every 15 minutes.
+
+After:
+
+> Team reports refresh every `[refresh interval]`. Confirm the interval with the product owner before publishing.
+
+Why it works: The revision avoids inventing a metric and leaves a visible placeholder for review.
+
+## Example 22: Make Review Ownership Explicit
+
+Before:
+
+> Publish the billing permissions guide after editing.
+
+After:
+
+> Ask the billing product owner to verify roles, plan limits, and invoice terminology before publishing the guide.
+
+Why it works: The revision identifies the reviewer needed for high-risk product facts.
+
+## Example 23: Replace Stale Content Instead of Adding Around It
+
+Before:
+
+> Add the new API endpoint to the page, but leave the retired endpoint section unchanged.
+
+After:
+
+> Move the retired endpoint to `Deprecated endpoints`, add the replacement endpoint, and include the migration action.
+
+Why it works: The revision prevents conflicting guidance and gives users a clear path forward.
+
+## Example 24: Keep Generated Output Secondary
+
+Before:
+
+> Edit the exported HTML page to fix the setup step.
+
+After:
+
+> Edit the Markdown source for the setup step, then rebuild or preview the published output.
+
+Why it works: The revision keeps the maintained source in version control and avoids hidden edits in generated files.

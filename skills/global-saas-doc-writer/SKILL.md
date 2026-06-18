@@ -14,6 +14,7 @@ Use this skill when the user asks to:
 - Draft, rewrite, or review product documentation.
 - Create a Help Center article, user guide, troubleshooting guide, FAQ, changelog, release note, onboarding doc, developer doc, or UI-related doc.
 - Improve documentation for global readability, terminology consistency, procedural clarity, UI labels, error recovery, or AI/cloud/developer product language.
+- Update docs in a docs-as-code workflow after a product, API, UI, release, or support-learning change.
 - Run a quality gate against documentation content.
 
 ## Required Inputs
@@ -25,6 +26,8 @@ Before drafting, identify or request:
 - Product facts, feature behavior, limits, prerequisites, permissions, and availability.
 - Known UI labels, navigation paths, commands, API fields, error messages, or metrics.
 - Known friction, edge cases, risks, and troubleshooting needs.
+- Source of truth for product behavior, such as UI, API contract, release plan, issue, support trend, or approved product note.
+- Review needs for product, engineering, support, legal, security, or localization-sensitive content.
 - Output destination or format, if the user wants a file update.
 
 If key facts are missing, proceed with clearly marked placeholders only when safe. Do not invent behavior, error causes, UI labels, metrics, permissions, pricing, regions, legal terms, security claims, or compliance claims.
@@ -39,8 +42,9 @@ If key facts are missing, proceed with clearly marked placeholders only when saf
 6. Mark optional or conditional steps explicitly.
 7. Include expected results after important actions.
 8. Add restrictions, warnings, troubleshooting, or escalation guidance when failure or risk is likely.
-9. Apply terminology, UI label, global-readability, command/reference, and source-safety rules.
-10. Review against the quality gate before returning or saving the result.
+9. For repository updates, inspect nearby public docs, avoid duplicated guidance, update directly affected related docs, and keep the diff focused.
+10. Apply terminology, UI label, global-readability, command/reference, maintainability, and source-safety rules.
+11. Review against the quality gate before returning or saving the result.
 
 For deeper guidance, load only the relevant public files:
 
@@ -77,6 +81,8 @@ Before finalizing, check that:
 - The document does not invent product behavior, error causes, metrics, or guarantees.
 - UI labels, paths, commands, API fields, and error messages are exact or clearly marked as placeholders.
 - Required role, plan, region, version, setup, quota, or permission appears when relevant.
+- Related docs, changelogs, release notes, or troubleshooting pages are updated when the product change affects them.
+- Repeated setup, warning, or reference content links to a canonical source instead of being duplicated.
 - Steps are ordered, action-led, and testable.
 - Optional and conditional steps, restrictions, and risk notices appear before the relevant action.
 - The content uses plain global English, consistent terms, and sentence-style headings.
@@ -105,4 +111,6 @@ Before finalizing, check that:
 - Do not include proprietary examples unless the user provides approved public content.
 - Do not claim security, privacy, compliance, uptime, availability, accuracy, or performance unless approved facts support the claim.
 - Do not imply AI systems have intent, feelings, judgment, or guaranteed correctness.
+- Do not make generated output, copied website pages, or exported PDFs the maintained source unless the repository explicitly requires it.
+- Do not hide unresolved product facts in polished prose. Mark them as placeholders or list them as open questions.
 - If a rule depends on a specific company's brand voice, product names, word list, font, UI system, or legal requirement, mark it as source-specific and do not generalize it.

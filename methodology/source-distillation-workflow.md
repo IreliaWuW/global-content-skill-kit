@@ -6,6 +6,17 @@ Use this workflow to turn reference materials into public-safe, original documen
 
 The goal is to extract reusable writing patterns without copying or revealing source content.
 
+## Workspace Separation
+
+Keep four layers separate:
+
+- Private source material: original reference files that must not be copied, committed, quoted, or exposed.
+- Temporary private notes: short working notes used only to identify broad patterns.
+- Public draft artifacts: original rules, templates, examples, and checklists written without source wording.
+- Published repository files: reviewed public Markdown or JSON that passes the public-diff checklist.
+
+Do not use public repository files as a place to park raw excerpts, screenshots, source titles, source file names, customer details, or proprietary examples.
+
 ## Two-Pass Workflow
 
 Use two separate passes so private-source review and public writing do not blend together.
@@ -32,6 +43,15 @@ Work only from sanitized broad patterns retained from Pass 1, not from source te
 5. Add only the original rule or template to the public repository.
 6. Review the public diff before committing.
 
+## Two-Reviewer Mindset
+
+During distillation, review the work from two positions:
+
+- Content reviewer: Does the rule help an AI agent write better documentation for SaaS, AI, cloud, developer, or Help Center content?
+- Source-safety reviewer: Could the public artifact reveal or reconstruct private source material?
+
+If a rule is useful but too tied to one source owner's brand, product, workflow, or toolchain, mark it as source-specific and exclude it from the generalized skill.
+
 ## Distillation Test
 
 A public artifact passes the distillation test when:
@@ -41,6 +61,7 @@ A public artifact passes the distillation test when:
 - It uses fictional or approved public examples.
 - It stands alone as original guidance.
 - It does not reveal private file names, document titles, authors, customers, or product details.
+- It is useful without requiring access to the private source.
 
 ## Public-Diff Review Checklist
 
@@ -54,6 +75,8 @@ Before committing a public update, inspect the diff and confirm:
 - Any citation points to an approved public source, not a private file.
 - New rules are written as original guidance that can stand without the source.
 - Placeholder text is either intentional or clearly marked for later replacement.
+- Public files contain no temporary private notes or draft excerpts.
+- The update touches only the files required for the distillation task.
 
 Suggested local checks:
 
@@ -71,3 +94,4 @@ git diff
 - Proprietary terms or internal labels
 - Screenshots or copied tables
 - Private file names or metadata
+- Tool, platform, or workflow mandates that only make sense for one source owner's environment

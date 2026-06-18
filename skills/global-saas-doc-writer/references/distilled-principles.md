@@ -118,6 +118,21 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Use inline links only when the reader must leave the current topic at that point. Otherwise, use related links or next steps.
 - Use descriptive link text. Do not use "click here."
 
+## Docs-as-Code and Maintainability
+
+- Treat documentation changes as product changes: review the affected Help Center pages, guides, reference pages, changelogs, and release notes when behavior changes.
+- Keep Markdown source as the editable record unless the repository defines another source of truth.
+- Make small, reviewable documentation updates close to the product work that caused them.
+- Identify the source of truth for each factual claim, such as the UI, API schema, release plan, ticket, product note, or approved owner.
+- Use placeholders for unknown release dates, owners, metrics, UI labels, limits, or behavior instead of guessing.
+- Update related docs together when one change affects setup, UI paths, API fields, permissions, troubleshooting, or release communication.
+- Link to a canonical explanation instead of copying the same setup, warning, or reference table into multiple docs.
+- Remove or redirect stale content when replacement guidance exists.
+- Use support tickets, search behavior, page traffic, failed tasks, and reviewer feedback as signals for docs that need maintenance.
+- Treat community or cross-functional contributions as drafts until product accuracy and publication readiness are reviewed.
+- Keep build, preview, link, and validation checks documented in the repository when they are required for publishing.
+- Do not make generated output, exported PDFs, or copied website pages the maintained source unless the repository explicitly requires it.
+
 ## Notes, Warnings, and Limitations
 
 - Use notes sparingly for information that prevents a mistake or explains a real constraint.
@@ -136,3 +151,4 @@ These ideas appeared tied to the source owner's brand, products, or internal sty
 - Company-specific cloud initiative names
 - Company-specific A-Z word-list entries that do not generalize to SaaS, AI, cloud, or developer documentation
 - Company-specific DITA tag rules, book-front-matter rules, index-entry rules, and hardware safety notice formatting
+- Company-specific publishing toolchains, repository hosting preferences, contribution processes, or documentation staffing formulas
