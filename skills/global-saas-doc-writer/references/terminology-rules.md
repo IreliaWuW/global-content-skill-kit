@@ -10,6 +10,17 @@ Use this file to keep product documentation consistent without importing proprie
 - Define a term the first time it appears if the audience may not know it.
 - Use one term for one concept throughout a document.
 - Avoid internal team names, project names, or implementation labels in user-facing docs.
+- Do not give a familiar word a special technical meaning unless the product already does and the document defines it.
+- Do not create a new term when a common term already works.
+- Research emerging technical terms before inventing names for new AI, cloud, or developer concepts.
+
+## Term Decision Flow
+
+1. Use the exact product or UI term if the term appears in the product.
+2. Use the audience's common term if it is accurate and not misleading.
+3. Use a precise technical term if precision changes the user's action or risk.
+4. Define the term in context if the audience may not know it.
+5. Replace the term if it is internal-only, ambiguous, overloaded, or hard to translate.
 
 ## Preferred Generic Terms
 
@@ -24,6 +35,10 @@ Use this file to keep product documentation consistent without importing proprie
 | delete | destroy, kill, remove forever |
 | turn on | enable only when the UI uses "Enable" |
 | turn off | disable only when the UI uses "Disable" |
+| problem | issue as a synonym for problem |
+| stopped responding | crashed, died, failed, unless the technical condition is truly a failure |
+| keyboard shortcut | hot key, accelerator key, speed key |
+| start or turn on | boot as a verb for general audiences |
 
 ## AI Terms
 
@@ -31,6 +46,10 @@ Use this file to keep product documentation consistent without importing proprie
 - Use "suggestion", "draft", or "recommendation" only when that matches product behavior.
 - Avoid "the AI understands", "the AI knows", or "the AI decides" unless describing a user-facing conceptual model with care.
 - State that users should review generated output when accuracy matters.
+- Identify automation honestly. Do not imply the user is interacting with a person.
+- Use "prompt" for the user input sent to an AI feature when the product uses that concept.
+- Avoid human traits for AI, bots, devices, or services. Describe observable behavior instead.
+- Do not use broad labels like "intelligent" or "smart" unless the product uses them and the value is concrete.
 
 ## Cloud Terms
 
@@ -38,6 +57,9 @@ Use this file to keep product documentation consistent without importing proprie
 - Use "quota" for a hard allocation and "limit" for a product boundary.
 - Use "resource" only when the product or platform treats the item as a managed object.
 - Distinguish authentication from authorization.
+- Avoid inventing new `-aaS` acronyms. Describe what the service provides instead.
+- Use "cloud services", "cloud platform", or the specific service name when "the cloud" is too vague.
+- Define specialized cloud terms on first use for mixed or admin audiences.
 
 ## Developer Terms
 
@@ -45,6 +67,10 @@ Use this file to keep product documentation consistent without importing proprie
 - Do not expose example credentials that look real.
 - Use angle-bracket placeholders for user-specific values, such as `<project-id>`.
 - Use backticks for code, CLI commands, file paths, API fields, and literal values.
+- Preserve required capitalization for code, API fields, environment variables, command options, and language keywords.
+- Format command-line options and flags as code.
+- Name exceptions and error codes exactly when known, then describe the condition that triggers them.
+- Include data type, default value, and permission requirements when they change how the user implements the feature.
 
 ## UI Label Handling
 
@@ -52,6 +78,54 @@ Use this file to keep product documentation consistent without importing proprie
 - If the label is unknown, use a placeholder like `[Button label]`.
 - Do not translate UI labels unless the task is explicitly localization-related.
 - Do not invent menu paths. Mark uncertain paths as placeholders.
+- Use `>` only for a simple, sequential UI path where each item is selected in order.
+- Put spaces around `>` in UI paths: `Settings > Billing > Invoices`.
+- Do not mix different interaction types in one compressed path if the user must open, enter, choose, or confirm along the way.
+- Do not include label punctuation such as a trailing colon or ellipsis unless it is needed to identify the label.
+
+## UI Action Verbs
+
+| Use | For |
+| --- | --- |
+| open | Apps, files, folders, panes, dialogs, menus, and links that open something |
+| close | Apps, files, folders, panes, dialogs, and windows |
+| go to | A location in the UI, documentation, console, or product area |
+| select | UI options, values, links, menu items, and buttons |
+| enter | Text, values, commands, prompts, or other user-provided input |
+| clear | Removing a selection from a checkbox or field |
+| choose | A user preference or option set |
+| turn on / turn off | Toggles and binary settings |
+
+Avoid "click", "right-click", "tap", "swipe", and similar input-specific verbs unless the input method is the point of the instruction.
+
+## Acronyms and Abbreviations
+
+- Spell out an unfamiliar acronym on first use, then use the acronym consistently.
+- Do not introduce an acronym that appears only once unless search requirements justify it.
+- Avoid first-use acronyms in headings unless the acronym is the user's expected search term.
+- Use "a" or "an" based on pronunciation, not spelling.
+- Make acronym plurals with a lowercase `s` when needed.
+- Avoid possessive acronym forms unless the acronym names a person, company, or organization.
+- In machine-translated content, be careful with acronyms that are also common English words.
+
+## Capitalization and Punctuation
+
+- Use sentence-style capitalization by default.
+- Capitalize proper nouns, product names, API names, and UI labels as approved or as shown in the product.
+- Do not use all uppercase for emphasis.
+- Do not use all lowercase as a style choice unless the code, brand, or product requires it.
+- Use one space after sentence punctuation.
+- Prefer short sentences over semicolons and heavily punctuated clauses.
+- Use a serial comma in lists of three or more items.
+- Avoid slashes to mean "or"; write the choice clearly.
+- Use question marks sparingly in documentation headings. Prefer answer-led headings when the reader needs a fix.
+
+## Contractions
+
+- Common contractions can make user-facing content sound natural.
+- Do not mix a contraction and its spelled-out form in the same short UI flow.
+- Avoid awkward or ambiguous contractions.
+- Do not use contractions when they could reduce clarity for legal, security, compliance, or high-risk instructions.
 
 ## Consistency Check
 
@@ -62,3 +136,5 @@ Before finalizing, scan for:
 - Acronyms that are not defined
 - Internal terms that should be replaced
 - Placeholders that should be filled or removed
+- UI action verbs that assume a mouse, touch, or keyboard when the instruction should be input-neutral
+- Words used with multiple meanings in the same document

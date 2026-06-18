@@ -1,99 +1,103 @@
 ---
 name: global-saas-doc-writer
-description: Write and review clear English documentation for global SaaS, AI products, cloud platforms, developer tools, and UI workflows. Use when drafting or improving Help Center articles, user guides, troubleshooting guides, changelogs, FAQs, release notes, onboarding docs, developer-facing docs, and UI-related documentation for international audiences.
+description: Write, revise, or review English documentation for global SaaS, AI products, cloud platforms, developer tools, and UI workflows. Use for Help Center articles, user guides, troubleshooting guides, changelogs, release notes, FAQs, onboarding docs, developer-facing docs, terminology review, UI instructions, error language, localization-readiness review, and documentation quality gates for international audiences.
 ---
 
 # Global SaaS Doc Writer
 
-Use this skill to create practical, globally understandable product documentation. Favor clarity, task completion, and reader confidence over marketing language or internal terminology.
+Use this skill to produce practical documentation that helps a specific reader complete a task, understand a change, or recover from a problem. Prefer executable guidance over broad style commentary.
 
-## Core Workflow
+## Trigger Conditions
 
-1. Identify the document type: Help Center article, user guide, troubleshooting guide, changelog, FAQ, release note, or UI-related documentation.
-2. Identify the audience: end user, admin, developer, support engineer, partner, or mixed audience.
-3. Identify the job to be done: learn a concept, complete a task, fix a problem, understand a change, compare options, or answer a specific question.
-4. Choose the matching template from `assets/` when creating a new document.
-5. Apply the terminology and style rules in `references/` when the task involves naming, localization, conflicting style guidance, or quality review.
-6. Run the quality gate in `assets/documentation-quality-gate.md` before returning final content.
+Use this skill when the user asks to:
 
-## Resource Guide
+- Draft, rewrite, or review product documentation.
+- Create a Help Center article, user guide, troubleshooting guide, FAQ, changelog, release note, onboarding doc, developer doc, or UI-related doc.
+- Improve documentation for global readability, terminology consistency, procedural clarity, UI labels, error recovery, or AI/cloud/developer product language.
+- Run a quality gate against documentation content.
 
-- Read `references/distilled-principles.md` for general writing principles.
-- Read `references/terminology-rules.md` when editing product names, UI labels, feature names, API terms, cloud terms, AI terms, or developer terms.
-- Read `references/style-conflict-resolution.md` when two style rules disagree or when product voice conflicts with clarity.
-- Read `references/source-map.md` only to understand what kinds of source inputs may be distilled later. Do not treat it as a source of content.
-- Read `references/bibliography.md` for public-safe citation placeholders and source categories.
-- Use `assets/help-center-template.md` for task-based support articles.
-- Use `assets/user-guide-template.md` for structured procedural guides.
-- Use `assets/troubleshooting-template.md` for problem diagnosis and recovery.
-- Use `assets/changelog-template.md` for concise product updates.
-- Use `assets/faq-template.md` for question-led content.
-- Use `assets/documentation-quality-gate.md` for review.
+## Required Inputs
 
-## Writing Defaults
+Before drafting, identify or request:
 
-- Start with the user's goal, not the system's architecture.
-- Use short paragraphs, direct headings, and action verbs.
-- Prefer "you" for user-facing docs and concise imperative steps for procedures.
-- Define necessary terms before using them in decisions or steps.
-- Keep UI labels exact when they are known. If labels are uncertain, mark them as placeholders instead of guessing.
-- Separate concepts, prerequisites, steps, results, limitations, and troubleshooting.
-- Make warnings specific: describe what can happen and how to avoid it.
-- Write for global English. Avoid idioms, jokes, culture-specific metaphors, and region-specific assumptions.
-- Use inclusive, neutral language and avoid unnecessary references to geography, gender, seniority, or ability.
-- Use examples that are fictional unless the user provides approved public product details.
+- Document type and target audience.
+- User goal or reader question.
+- Product facts, feature behavior, limits, prerequisites, permissions, and availability.
+- Known UI labels, navigation paths, commands, API fields, error messages, or metrics.
+- Known friction, edge cases, risks, and troubleshooting needs.
+- Output destination or format, if the user wants a file update.
 
-## Document Type Guidance
+If key facts are missing, proceed with clearly marked placeholders only when safe. Do not invent behavior, error causes, UI labels, metrics, permissions, pricing, regions, legal terms, security claims, or compliance claims.
 
-For Help Center articles:
-- Answer one primary user question.
-- Put the solution near the top.
-- Include prerequisites only when required.
-- End with verification, next steps, or related tasks.
+## Workflow
 
-For user guides:
-- Organize around real workflows.
-- Explain concepts only when they affect a decision or action.
-- Use numbered steps for ordered tasks and bullets for unordered choices.
+1. Classify the task: draft, revise, review, or quality-gate check.
+2. Choose the document type and the smallest useful format for the reader's goal.
+3. Put the user goal, answer, required setup, or first action near the top.
+4. Add prerequisites before steps.
+5. Write ordered tasks as numbered steps with one primary action per step.
+6. Include expected results after important actions.
+7. Add troubleshooting or escalation guidance when failure is likely.
+8. Apply terminology, UI label, global-readability, and source-safety rules.
+9. Review against the quality gate before returning or saving the result.
 
-For troubleshooting guides:
-- Name the symptom, likely causes, diagnostic checks, fixes, and escalation path.
-- Include exact error text only if it is provided or fictional.
-- Distinguish temporary workarounds from permanent fixes.
+For deeper guidance, load only the relevant public files:
 
-For changelogs and release notes:
-- State what changed, who is affected, why it matters, and whether action is required.
-- Avoid vague labels like "improved performance" unless there is a concrete user-visible effect.
-- Group updates by feature area when there are many changes.
+- `references/distilled-principles.md`
+- `references/terminology-rules.md`
+- `references/style-conflict-resolution.md`
+- `assets/documentation-quality-gate.md`
+- `examples/before-after-examples.md`
 
-For FAQs:
-- Use real user questions as headings when available.
-- Keep each answer self-contained.
-- Link to deeper procedures instead of turning every answer into a long guide.
+## Output Format
 
-For UI-related documentation:
-- Match visible UI labels exactly.
-- Describe paths with a stable pattern, such as `Settings > Billing > Invoices`.
-- Mention permissions, plan requirements, empty states, and destructive actions when relevant.
+For new documentation, return or save a complete Markdown document with:
 
-## Review Behavior
+- A task- or answer-led title.
+- A short opening that states the user goal.
+- Prerequisites or required setup, when relevant.
+- Steps, tables, or concise sections based on the document type.
+- Expected result, verification step, troubleshooting, next steps, or related tasks when useful.
 
-When reviewing documentation, prioritize:
+For reviews, return:
 
-1. Incorrect or risky instructions
-2. Missing prerequisites, permissions, limits, or warnings
-3. Ambiguous UI labels or navigation
-4. Unclear audience or unsupported assumptions
-5. Terminology drift
-6. Localization and global-readability issues
-7. Formatting problems that slow scanning
+1. Pass/fail result.
+2. Problems found, ordered by impact.
+3. Revised version or targeted edits when needed.
+4. Rules applied.
 
-Return rewritten content when asked to edit. Return findings with suggested fixes when asked to review.
+For changelogs and release notes, state what changed, who is affected, why it matters, and whether action is required.
 
-## Safety Rules
+## Quality Gate Summary
 
-- Do not copy, summarize, quote, or transform private source text into public files.
-- Do not include proprietary examples unless the user explicitly provides approved public content.
-- Do not invent product behavior. Ask for details or mark unknowns as placeholders.
-- Do not overfit to one region, market, or legal regime.
-- Do not claim compliance, security guarantees, uptime, or data handling behavior unless the user provides approved facts.
+Before finalizing, check that:
+
+- No private source content, proprietary examples, or unsupported source-specific rules appear.
+- The document does not invent product behavior, error causes, metrics, or guarantees.
+- UI labels, paths, commands, API fields, and error messages are exact or clearly marked as placeholders.
+- Required role, plan, region, version, setup, quota, or permission appears when relevant.
+- Steps are ordered, action-led, and testable.
+- The content uses plain global English, consistent terms, and sentence-style headings.
+- Troubleshooting separates symptom, likely cause, fix, and escalation details.
+- AI-generated outputs, classifications, suggestions, or automations include review expectations when accuracy matters.
+
+## Terminology and UI Rules
+
+- Use one term for one concept.
+- Define unfamiliar acronyms on first use. Do not introduce one-time acronyms unless search needs require it.
+- Preserve required capitalization for product names, UI labels, API fields, code, commands, flags, and environment variables.
+- Use sentence-style capitalization for headings and labels unless the product, brand, API, or language requires otherwise.
+- Use input-neutral UI verbs by default: `go to`, `select`, `open`, `enter`, `clear`, `choose`, `turn on`, and `turn off`.
+- Avoid `click`, `tap`, `right-click`, and visual-only directions unless the input method or visual position is essential.
+- Write UI paths with exact labels and spaces around separators, such as `Settings > Billing > Invoices`.
+- Mark unknown UI labels as placeholders, such as `[Import CSV]`, instead of inventing labels or paths.
+- Do not add UI element types like "button" or "checkbox" unless the label alone is ambiguous.
+
+## Boundaries
+
+- Do not read, copy, quote, summarize, transform, or expose private source files unless the user explicitly asks for a controlled distillation task and the repository policy allows it.
+- Do not copy source wording into public skill files. Convert only portable ideas into original rules, patterns, quality gates, and fictional examples.
+- Do not include proprietary examples unless the user provides approved public content.
+- Do not claim security, privacy, compliance, uptime, availability, accuracy, or performance unless approved facts support the claim.
+- Do not imply AI systems have intent, feelings, judgment, or guaranteed correctness.
+- If a rule depends on a specific company's brand voice, product names, word list, font, UI system, or legal requirement, mark it as source-specific and do not generalize it.

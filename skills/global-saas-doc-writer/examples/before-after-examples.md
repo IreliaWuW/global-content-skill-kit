@@ -50,3 +50,102 @@ After:
 > CSV exports now include the `Last updated` column. This helps admins audit recent workspace changes without opening each record.
 
 Why it works: The revision states what changed and why it matters.
+
+## Example 5: Put the Goal Before the Mechanism
+
+Before:
+
+> DeltaDesk uses a background classification pipeline to process shared inbox messages.
+
+After:
+
+> Use message categories to route shared inbox messages to the right team automatically.
+
+Why it works: The revision starts with what the user can accomplish before explaining how the product works.
+
+## Example 6: Use One Primary Action Per Step
+
+Before:
+
+> Open Settings, find notifications, turn on weekly digests, update the recipient list, and save.
+
+After:
+
+1. Go to `Settings > Notifications`.
+2. Turn on `Weekly digests`.
+3. In `Recipients`, enter the team email addresses.
+4. Select `Save`.
+
+Why it works: Each step has a clear action, location, and completion point.
+
+## Example 7: Avoid Guessing an Error Cause
+
+Before:
+
+> The sync failed because your connector is misconfigured.
+
+After:
+
+> AtlasSync could not finish the sync job. Check the connector status, project permissions, and job quota before you run the job again.
+
+Why it works: The revision does not invent a cause. It gives concrete checks that help the user recover.
+
+## Example 8: Make UI Instructions Input-Neutral
+
+Before:
+
+> Click the blue button on the right side of the page.
+
+After:
+
+> In `Import history`, select `Retry import`.
+
+Why it works: The revision uses the visible UI label and section name instead of relying on mouse input, color, or position.
+
+## Example 9: Improve Acronym Handling
+
+Before:
+
+> Configure RLS before adding members.
+
+After:
+
+> Configure row-level security (RLS) before adding members. Later in this guide, RLS refers to row-level security.
+
+Why it works: The revision defines the acronym before relying on it.
+
+## Example 10: Make Dates Global-Ready
+
+Before:
+
+> The legacy endpoint stops working on 07/09/2026.
+
+After:
+
+> The legacy endpoint stops working on July 9, 2026.
+
+Why it works: The revision avoids a numeric date that readers in different regions could interpret differently.
+
+## Example 11: Keep AI Boundaries Honest
+
+Before:
+
+> InsightBot knows which incidents matter and automatically writes the correct postmortem.
+
+After:
+
+> InsightBot drafts a postmortem from selected incident data. Review the draft for missing events, incorrect impact, and action items before you publish it.
+
+Why it works: The revision avoids human traits and unsupported accuracy claims, then tells the user what to verify.
+
+## Example 12: Turn a Vague Release Note Into a User-Facing One
+
+Before:
+
+> Improved API reliability.
+
+After:
+
+> ForgeCLI now retries deployment status requests after temporary network timeouts. No configuration change is required.
+
+Why it works: The revision names the changed behavior and whether users need to act.

@@ -17,6 +17,9 @@ Use this checklist before publishing or returning documentation.
 - UI labels, paths, commands, API fields, and configuration names are exact or clearly marked as placeholders.
 - Prerequisites, permissions, limits, plans, regions, and versions are included when relevant.
 - Risky or destructive actions include consequences and recovery guidance.
+- Error causes are stated only when known.
+- Claims about reliability, accuracy, security, compliance, availability, and automation are supported by approved facts.
+- AI-generated outputs, suggestions, or automations include review expectations when accuracy matters.
 
 ## Usefulness
 
@@ -25,6 +28,20 @@ Use this checklist before publishing or returning documentation.
 - Steps are ordered and testable.
 - Expected results are included after important actions.
 - Troubleshooting or escalation guidance exists when failure is likely.
+- The document uses the smallest useful format for the task.
+- The first screenful contains the answer, required setup, or first action.
+- Tables are used for comparisons, options, diagnostics, or branching paths rather than decorative layout.
+
+## Procedures and UI
+
+- Each step has one primary action unless two short actions happen in the same UI location.
+- Steps start with imperative verbs.
+- The location comes before the action when the reader could be unsure where to act.
+- Completion actions such as save, apply, confirm, deploy, restart, or verify are included.
+- UI paths use exact labels and consistent separators, such as `Settings > Billing > Invoices`.
+- Instructions use input-neutral verbs unless a mouse, touch, keyboard, or voice action is required.
+- Keyboard or accessible alternatives are included when interaction details matter.
+- Visual position is not the only locator for an action or control.
 
 ## Global Readability
 
@@ -32,6 +49,11 @@ Use this checklist before publishing or returning documentation.
 - The text avoids idioms, cultural references, jokes, and unnecessary metaphors.
 - Terms are defined before they are used in decisions.
 - Examples are fictional or approved public examples.
+- Sentences use standard word order where possible.
+- Articles and clarifying words are included when they prevent ambiguity.
+- Dates, numbers, and abbreviations are safe for a global audience.
+- Modifier stacks are rewritten as clauses or shorter sentences.
+- The same word is used for the same concept.
 
 ## Structure
 
@@ -40,6 +62,10 @@ Use this checklist before publishing or returning documentation.
 - Lists are parallel and easy to scan.
 - Tables are used only when comparison helps.
 - Notes and warnings are specific and limited.
+- Heading levels, not manual formatting, show hierarchy.
+- Heading capitalization is sentence-style unless a product, API, or language convention requires otherwise.
+- A table is introduced by a sentence that explains what the table contains.
+- Long procedures are split into phases or separate tasks.
 
 ## Terminology
 
@@ -47,6 +73,19 @@ Use this checklist before publishing or returning documentation.
 - Acronyms are defined or removed.
 - Internal names and implementation labels are removed.
 - Placeholders are consistent and easy to replace.
+- Acronyms are not introduced for one-time use unless search requirements justify them.
+- Code, commands, API fields, flags, environment variables, and literals use code formatting.
+- Developer reference content includes required types, defaults, exceptions, errors, and permissions when relevant.
+- AI, bot, device, or service descriptions avoid unsupported human traits.
+
+## Error and Troubleshooting Language
+
+- The symptom is separated from the likely cause and fix.
+- The text does not blame the user.
+- Apologies are reserved for serious product-owned failures.
+- Recovery steps are concrete and ordered.
+- Escalation guidance lists the information support needs.
+- Temporary workarounds are labeled as temporary.
 
 ## Final Review
 
@@ -54,3 +93,4 @@ Use this checklist before publishing or returning documentation.
 - No long excerpts from any source appear in the document.
 - No proprietary examples appear unless explicitly approved.
 - Claims about security, privacy, compliance, uptime, or legal behavior are supported by approved facts.
+- Source-specific rules are either excluded or marked as source-specific, do not copy directly.
