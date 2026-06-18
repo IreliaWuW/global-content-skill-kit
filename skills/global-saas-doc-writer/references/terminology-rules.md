@@ -13,6 +13,9 @@ Use this file to keep product documentation consistent without importing proprie
 - Do not give a familiar word a special technical meaning unless the product already does and the document defines it.
 - Do not create a new term when a common term already works.
 - Research emerging technical terms before inventing names for new AI, cloud, or developer concepts.
+- Avoid filler and vague catchalls such as "etc." Use a specific category, such as "device drivers, firmware, and other code."
+- Do not use "please" in procedural steps. The imperative verb is enough.
+- Avoid turning nouns into verbs when a clear verb exists, such as using "solve" instead of "solution" as a verb.
 
 ## Term Decision Flow
 
@@ -71,6 +74,9 @@ Use this file to keep product documentation consistent without importing proprie
 - Format command-line options and flags as code.
 - Name exceptions and error codes exactly when known, then describe the condition that triggers them.
 - Include data type, default value, and permission requirements when they change how the user implements the feature.
+- In running text, identify code-like names by type when needed: command, option, parameter, method, class, field, or environment variable.
+- In command instructions, show the command exactly as the user must enter it and explain variables, parameters, and options immediately after the example.
+- Preserve case for case-sensitive commands. Use lowercase only when the command language is not case-sensitive and local convention supports it.
 
 ## UI Label Handling
 
@@ -82,6 +88,8 @@ Use this file to keep product documentation consistent without importing proprie
 - Put spaces around `>` in UI paths: `Settings > Billing > Invoices`.
 - Do not mix different interaction types in one compressed path if the user must open, enter, choose, or confirm along the way.
 - Do not include label punctuation such as a trailing colon or ellipsis unless it is needed to identify the label.
+- Refer to the named UI area when possible, such as a field, pane, table, view, page, dialog, or menu.
+- Avoid generic wording like "in the UI" when a specific control or location is known.
 
 ## UI Action Verbs
 
@@ -119,6 +127,9 @@ Avoid "click", "right-click", "tap", "swipe", and similar input-specific verbs u
 - Use a serial comma in lists of three or more items.
 - Avoid slashes to mean "or"; write the choice clearly.
 - Use question marks sparingly in documentation headings. Prefer answer-led headings when the reader needs a fix.
+- Use symbols in running text only when the symbol itself matters, such as a wildcard, operator, key, or literal value.
+- For global money amounts, prefer ISO currency codes when a local symbol could be ambiguous.
+- Do not add thousands separators to values that users must enter literally if the separator would cause an error.
 
 ## Contractions
 
@@ -126,6 +137,15 @@ Avoid "click", "right-click", "tap", "swipe", and similar input-specific verbs u
 - Do not mix a contraction and its spelled-out form in the same short UI flow.
 - Avoid awkward or ambiguous contractions.
 - Do not use contractions when they could reduce clarity for legal, security, compliance, or high-risk instructions.
+
+## Dates, Times, and Numbers
+
+- Use one date style within a document.
+- Spell out month names when a numeric date could be ambiguous.
+- Do not mix 12-hour and 24-hour time formats in the same document.
+- Put a leading zero before a decimal value less than 1.
+- Use numerals for exact values, percentages, ratios, versions, slots, labels, and data entry values.
+- Rewrite a sentence that starts with a numeral unless spelling out the number is clearer.
 
 ## Consistency Check
 
@@ -138,3 +158,5 @@ Before finalizing, scan for:
 - Placeholders that should be filled or removed
 - UI action verbs that assume a mouse, touch, or keyboard when the instruction should be input-neutral
 - Words used with multiple meanings in the same document
+- Command, parameter, or option names that are not identified by type
+- Generic UI references that should name a specific field, pane, table, view, or control

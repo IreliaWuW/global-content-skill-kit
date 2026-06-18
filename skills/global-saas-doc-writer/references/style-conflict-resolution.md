@@ -65,6 +65,8 @@ Decision rule:
 - Use `click`, `tap`, `press`, or keyboard names only when the product requires that method.
 - Add keyboard or accessible alternatives when interaction details matter.
 
+Source conflict to resolve: some enterprise GUI guidance uses mouse-specific verbs for particular controls. In this skill, keep input-neutral verbs as the default for global SaaS docs. Use mouse-specific verbs only when the product interaction is truly mouse-only, when documenting a hardware or desktop-specific action, or when exact UI behavior would be misleading without the input method.
+
 ### Conversational Tone vs. Localization Safety
 
 Use conversational language only when it stays grammatically clear. For content likely to be translated, favor complete sentences, standard word order, and explicit subjects.
@@ -84,6 +86,28 @@ Decision rule:
 - If the product caused a serious failure, acknowledge the impact and give the next step.
 - If the condition is external or unknown, state what happened and how to proceed.
 - If the user action is required, describe the action without blaming the user.
+
+### Note or Warning vs. Normal Section
+
+Use a labeled note, requirement, restriction, or warning only when the label changes how the reader should act. If the content is longer than one paragraph or contains multiple ideas, make it a normal section with a clear heading.
+
+Place risk guidance before the risky step. Do not bury restrictions after the user has already completed the action.
+
+### Link vs. Repeat
+
+Link to related material when it is long, reusable, or maintained elsewhere. Repeat a short prerequisite, restriction, or parameter detail only when leaving the page would interrupt the task.
+
+If content is repeated in multiple places, keep a maintenance plan or prefer linking.
+
+### Topic Purity vs. Help Center Convenience
+
+Enterprise topic guidance often separates task, concept, and reference content. Help Center articles can combine them when that helps the reader finish one job.
+
+Decision rule:
+
+- Keep the main article task-led.
+- Add only the concept or reference details needed to complete the task.
+- Move deeper explanations, API details, and option lists into separate sections or related articles.
 
 ### Source-Specific Rule vs. General Skill Rule
 
@@ -113,3 +137,5 @@ Ask the user or mark a placeholder when:
 - A change may be breaking or require migration.
 - A source rule appears tied to a specific brand, product, legal requirement, or internal word list.
 - A claim uses words like "always", "never", "guaranteed", "secure", "compliant", "best", or "automatic" without approved support.
+- A warning, limitation, or prerequisite changes whether the user can safely complete the task.
+- A command, option, API field, or data-entry value might be case-sensitive or entered literally.

@@ -11,6 +11,7 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Put the outcome or decision before the product mechanism. Explain architecture only when it changes what the reader should do.
 - Make the next action visible in the first screenful: start with the answer, setup requirement, or first step.
 - Choose the smallest useful format. A short answer, table, or checklist is better than a procedure when there is no ordered task.
+- Make each topic meaningful on its own. A reader who lands from search should know the audience, goal, and next action without reading a previous page.
 
 ## Global English
 
@@ -41,6 +42,9 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Keep procedures short enough to scan. Split long workflows into phases or separate tasks.
 - Use tables for alternative paths, input methods, options, or branching decisions.
 - Do not rely on visual position alone. Replace "on the right" with the control name, section name, or path.
+- Mark optional and conditional steps explicitly at the start of the step.
+- Keep explanations inside the step they support. Do not create a separate step that only explains the previous action.
+- End a procedure at the completed task. Point to the next task instead of continuing into a different workflow.
 
 ## Trust and Accuracy
 
@@ -53,6 +57,8 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Use passive voice sparingly when it prevents blaming the user or avoids an awkward sentence.
 - Reserve apologies for serious product-owned failures. For external conditions, be direct and helpful.
 - Avoid words that overpromise ease, speed, completeness, intelligence, or reliability unless approved evidence supports the claim.
+- State restrictions, limitations, and required authority before the user reaches the blocked action.
+- When a warning or limitation affects only one step, place it immediately before that step.
 
 ## AI Product Documentation
 
@@ -78,6 +84,8 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Remove implementation details, internal comments, and generated-code artifacts that do not help the user.
 - Format code-related elements consistently and preserve the capitalization required by the API, CLI, SDK, or language.
 - Explain default values, provider-specific behavior, and destructive options before showing examples that use them.
+- For command syntax, explain parameters and options immediately after the syntax, in the same order unless alphabetical order helps scanning.
+- For reference pages, keep explanations brief and factual. Move conceptual background and task steps to separate sections or linked topics.
 
 ## UI Documentation
 
@@ -90,6 +98,7 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Document keyboard or accessible alternatives when a task depends on interaction, shortcuts, or gestures.
 - Do not add UI element types, such as "button" or "checkbox", unless the label alone is ambiguous.
 - Omit UI label end punctuation, such as an ellipsis or colon, unless it is required to identify the label.
+- Refer to the specific UI area, field, pane, view, or table when possible instead of saying only "the UI" or "the interface."
 
 ## Content Shape
 
@@ -103,6 +112,19 @@ These principles are original public-safe guidance for global SaaS, AI, cloud, a
 - Use sentence-style capitalization for headings and labels unless product, brand, API, or language conventions require otherwise.
 - Limit punctuation in headings and short labels. Save sentence punctuation for sentences.
 - Put a short description before a table so the reader knows what the table is for.
+- Separate task, concept, and reference content when the document becomes dense. Tasks tell users how to act, concepts explain what to understand, and reference sections provide lookup details.
+- Keep lists short and parallel. If a list grows long, group the items or use a table.
+- Do not make a list item continue the lead-in sentence after the list. Each item should stand on its own as a phrase or sentence.
+- Use inline links only when the reader must leave the current topic at that point. Otherwise, use related links or next steps.
+- Use descriptive link text. Do not use "click here."
+
+## Notes, Warnings, and Limitations
+
+- Use notes sparingly for information that prevents a mistake or explains a real constraint.
+- Give notices meaningful labels, such as `Requirement`, `Restriction`, `Important`, or `Tip`, when the label helps the reader decide how to act.
+- If a note grows beyond one paragraph, turn it into a normal section with a heading.
+- Put risk notices before the action that creates the risk.
+- Distinguish informational notes from restrictions, data-loss risks, security risks, and physical-safety risks.
 
 ## Source-Specific Boundaries
 
@@ -113,3 +135,4 @@ These ideas appeared tied to the source owner's brand, products, or internal sty
 - Product-specific AI naming rules
 - Company-specific cloud initiative names
 - Company-specific A-Z word-list entries that do not generalize to SaaS, AI, cloud, or developer documentation
+- Company-specific DITA tag rules, book-front-matter rules, index-entry rules, and hardware safety notice formatting

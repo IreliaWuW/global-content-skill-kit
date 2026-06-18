@@ -31,6 +31,8 @@ Use this checklist before publishing or returning documentation.
 - The document uses the smallest useful format for the task.
 - The first screenful contains the answer, required setup, or first action.
 - Tables are used for comparisons, options, diagnostics, or branching paths rather than decorative layout.
+- Each topic or article can stand alone for a reader who arrives from search.
+- Conceptual and reference details support the task instead of burying it.
 
 ## Procedures and UI
 
@@ -42,6 +44,9 @@ Use this checklist before publishing or returning documentation.
 - Instructions use input-neutral verbs unless a mouse, touch, keyboard, or voice action is required.
 - Keyboard or accessible alternatives are included when interaction details matter.
 - Visual position is not the only locator for an action or control.
+- Optional and conditional steps are clearly marked.
+- The procedure ends at the completed task and does not drift into another workflow.
+- Specific UI areas, fields, panes, views, or tables are named when known.
 
 ## Global Readability
 
@@ -54,6 +59,8 @@ Use this checklist before publishing or returning documentation.
 - Dates, numbers, and abbreviations are safe for a global audience.
 - Modifier stacks are rewritten as clauses or shorter sentences.
 - The same word is used for the same concept.
+- Date, time, number, and currency formats are consistent and unambiguous.
+- Values that users must enter literally do not include punctuation that would cause errors.
 
 ## Structure
 
@@ -66,6 +73,9 @@ Use this checklist before publishing or returning documentation.
 - Heading capitalization is sentence-style unless a product, API, or language convention requires otherwise.
 - A table is introduced by a sentence that explains what the table contains.
 - Long procedures are split into phases or separate tasks.
+- List items are parallel and do not rely on the lead-in sentence continuing after the list.
+- Long notes are converted into normal sections.
+- Inline links are necessary at that point in the task, and link text describes the destination.
 
 ## Terminology
 
@@ -77,6 +87,9 @@ Use this checklist before publishing or returning documentation.
 - Code, commands, API fields, flags, environment variables, and literals use code formatting.
 - Developer reference content includes required types, defaults, exceptions, errors, and permissions when relevant.
 - AI, bot, device, or service descriptions avoid unsupported human traits.
+- Command examples explain variables, parameters, and options immediately after the syntax.
+- Code-like terms in running text are identified by type when the name alone could be unclear.
+- Vague catchalls such as "etc." are replaced with a specific category or removed.
 
 ## Error and Troubleshooting Language
 
@@ -86,6 +99,9 @@ Use this checklist before publishing or returning documentation.
 - Recovery steps are concrete and ordered.
 - Escalation guidance lists the information support needs.
 - Temporary workarounds are labeled as temporary.
+- Error messages describe the specific problem instead of saying only that an error occurred.
+- Message explanations do not repeat the message text without adding cause, consequence, or recovery guidance.
+- Restrictions and requirements appear before the blocked or risky action.
 
 ## Final Review
 

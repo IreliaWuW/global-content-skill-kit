@@ -149,3 +149,95 @@ After:
 > ForgeCLI now retries deployment status requests after temporary network timeouts. No configuration change is required.
 
 Why it works: The revision names the changed behavior and whether users need to act.
+
+## Example 13: Mark a Conditional Step
+
+Before:
+
+> Add a webhook secret. Enter the callback URL.
+
+After:
+
+1. Optional: Enter a webhook secret if your endpoint validates signed requests.
+2. Enter the callback URL.
+
+Why it works: The revision tells the reader when the step applies.
+
+## Example 14: Put a Restriction Before the Action
+
+Before:
+
+> Select `Delete workspace`. You cannot restore a deleted workspace.
+
+After:
+
+> Restriction: You cannot restore a deleted workspace.
+
+1. Select `Delete workspace`.
+
+Why it works: The reader sees the consequence before taking the risky action.
+
+## Example 15: Explain Command Variables
+
+Before:
+
+```bash
+forge deploy --project alpha --env prod
+```
+
+After:
+
+```bash
+forge deploy --project <project-id> --env <environment>
+```
+
+Where:
+
+- `<project-id>` is the project to deploy.
+- `<environment>` is the target environment, such as `staging` or `production`.
+
+Why it works: The revision separates reusable syntax from user-specific values.
+
+## Example 16: Use Descriptive Link Text
+
+Before:
+
+> For setup instructions, click here.
+
+After:
+
+> For setup instructions, see `Connect a support inbox`.
+
+Why it works: The revision tells the reader where the link goes.
+
+## Example 17: Avoid a Generic Error Message
+
+Before:
+
+> An error occurred.
+
+After:
+
+> AtlasSync could not create the export because the destination folder is read-only.
+
+Why it works: The revision names the problem and gives the user a concrete condition to fix.
+
+## Example 18: Keep List Items Parallel
+
+Before:
+
+> The import checks:
+>
+> - Missing ticket IDs
+> - It finds duplicate rows
+> - Whether dates are valid
+
+After:
+
+> The import checks for:
+>
+> - Missing ticket IDs
+> - Duplicate rows
+> - Invalid dates
+
+Why it works: The revision makes each list item use the same grammatical pattern.

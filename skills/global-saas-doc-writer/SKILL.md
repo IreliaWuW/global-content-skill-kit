@@ -32,14 +32,15 @@ If key facts are missing, proceed with clearly marked placeholders only when saf
 ## Workflow
 
 1. Classify the task: draft, revise, review, or quality-gate check.
-2. Choose the document type and the smallest useful format for the reader's goal.
+2. Choose the document type and the smallest useful format for the reader's goal: task, concept, reference, FAQ, troubleshooting, changelog, release note, or a focused combination.
 3. Put the user goal, answer, required setup, or first action near the top.
 4. Add prerequisites before steps.
 5. Write ordered tasks as numbered steps with one primary action per step.
-6. Include expected results after important actions.
-7. Add troubleshooting or escalation guidance when failure is likely.
-8. Apply terminology, UI label, global-readability, and source-safety rules.
-9. Review against the quality gate before returning or saving the result.
+6. Mark optional or conditional steps explicitly.
+7. Include expected results after important actions.
+8. Add restrictions, warnings, troubleshooting, or escalation guidance when failure or risk is likely.
+9. Apply terminology, UI label, global-readability, command/reference, and source-safety rules.
+10. Review against the quality gate before returning or saving the result.
 
 For deeper guidance, load only the relevant public files:
 
@@ -77,6 +78,7 @@ Before finalizing, check that:
 - UI labels, paths, commands, API fields, and error messages are exact or clearly marked as placeholders.
 - Required role, plan, region, version, setup, quota, or permission appears when relevant.
 - Steps are ordered, action-led, and testable.
+- Optional and conditional steps, restrictions, and risk notices appear before the relevant action.
 - The content uses plain global English, consistent terms, and sentence-style headings.
 - Troubleshooting separates symptom, likely cause, fix, and escalation details.
 - AI-generated outputs, classifications, suggestions, or automations include review expectations when accuracy matters.
@@ -92,6 +94,9 @@ Before finalizing, check that:
 - Write UI paths with exact labels and spaces around separators, such as `Settings > Billing > Invoices`.
 - Mark unknown UI labels as placeholders, such as `[Import CSV]`, instead of inventing labels or paths.
 - Do not add UI element types like "button" or "checkbox" unless the label alone is ambiguous.
+- In developer docs, identify code-like names by type when needed, such as command, option, parameter, method, class, field, or environment variable.
+- For command examples, explain variables, parameters, and options immediately after the syntax.
+- Use descriptive link text. Do not use "click here."
 
 ## Boundaries
 
